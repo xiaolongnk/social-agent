@@ -1,0 +1,21 @@
+# Account credentials template — copy to account.yaml and fill in
+# account.yaml is gitignored (never commit credentials)
+
+xiaohongshu:
+  # Option A: cookie-based session (recommended — login once in browser, export cookies)
+  cookies_file: ~/.socialflow/xhs_cookies.json
+
+  # Option B: username/password (less reliable, triggers captcha)
+  # phone: "+86xxxxxxxxxx"
+  # password: "your_password"
+
+  # Profile settings
+  profile_name: "your_xiaohongshu_display_name"
+
+posting:
+  # Image to use when no custom image is provided
+  default_cover: assets/images/default_cover.png
+  # Delay between actions (seconds) — keep human-like
+  action_delay: 2
+  # Time to post each day (24h format)
+  post_time: "09:00"

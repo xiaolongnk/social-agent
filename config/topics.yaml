@@ -1,0 +1,117 @@
+# Content Pillars — rotate daily
+# Each pillar has topic ideas and hashtag sets
+
+pillars:
+  - id: ai_coding
+    name: Claude / AI 编程
+    rotation_day: 1  # Monday
+    hashtags:
+      - "#Claude"
+      - "#AI编程"
+      - "#程序员"
+      - "#Claude Code"
+      - "#AI工具"
+      - "#效率工具"
+      - "#独立开发"
+    topic_ideas:
+      - "用 Claude Code 1小时完成了以前需要1天的功能"
+      - "Claude 多 Agent 架构实战：我是怎么管理10个App的"
+      - "AI 时代程序员的工作方式变了吗？我的真实体验"
+      - "Claude Code vs Cursor：我用了3个月后的对比"
+      - "如何让 AI 帮你写出不踩坑的代码"
+      - "我的 Claude Code 工作流：从需求到上线只需这几步"
+
+  - id: quant
+    name: Python 量化交易
+    rotation_day: 2  # Tuesday
+    hashtags:
+      - "#量化交易"
+      - "#Python"
+      - "#投资"
+      - "#量化策略"
+      - "#数据分析"
+      - "#程序员"
+      - "#个人投资"
+    topic_ideas:
+      - "我用 Python 回测了70+个策略，最终找到这个"
+      - "普通人做量化交易需要多少技术门槛？"
+      - "Sharpe Ratio 到底怎么看？一个实际案例"
+      - "回测陷阱：为什么你的策略在真实市场失效"
+      - "最大回撤控制：我踩过的坑和解法"
+      - "从零搭建量化回测框架：核心模块拆解"
+
+  - id: ios_dev
+    name: iOS/macOS 独立开发
+    rotation_day: 3  # Wednesday
+    hashtags:
+      - "#iOS开发"
+      - "#Swift"
+      - "#独立开发者"
+      - "#AppStore"
+      - "#macOS"
+      - "#程序员"
+      - "#副业"
+    topic_ideas:
+      - "独立开发1年，我上架了5个App，这是我学到的"
+      - "SwiftUI vs UIKit：2025年我的选择"
+      - "App Store 审核被拒3次，最终通过的经验"
+      - "StoreKit 2 内购接入踩坑全记录"
+      - "一个人能做出好App吗？我的工作流"
+      - "macOS App 和 iOS App 开发差异有多大"
+
+  - id: tech_thinking
+    name: 技术思维 / 方法论
+    rotation_day: 4  # Thursday
+    hashtags:
+      - "#程序员"
+      - "#技术思维"
+      - "#架构设计"
+      - "#软件工程"
+      - "#独立开发"
+      - "#职场"
+      - "#成长"
+    topic_ideas:
+      - "遇到技术难题，我的排查思路是这样的"
+      - "为什么我的代码越写越少，但功能越来越多"
+      - "技术选型怎么做？我的决策框架"
+      - "Debug 一个卡了3天的 bug，复盘这次经历"
+      - "从需求到上线：独立开发者的完整工作流"
+      - "过度工程的代价：我重构了3次的教训"
+
+  - id: behind_scenes
+    name: 幕后日常 / xlab 进展
+    rotation_day: 5  # Friday
+    hashtags:
+      - "#独立开发者"
+      - "#程序员日常"
+      - "#创业"
+      - "#副业"
+      - "#AppStore"
+      - "#打工人"
+      - "#独立开发"
+    topic_ideas:
+      - "我同时在做10个App，这是我的管理方式"
+      - "独立开发者的一天是怎么过的"
+      - "新App上线了！背后的开发故事"
+      - "这个月我在 App Store 赚了多少"
+      - "为什么我选择独立开发而不是去大厂"
+      - "独立开发最难的不是技术，而是这件事"
+
+  - id: consulting
+    name: 顾问视角
+    rotation_day: 6  # Saturday
+    hashtags:
+      - "#技术顾问"
+      - "#程序员"
+      - "#创业"
+      - "#非技术创始人"
+      - "#产品"
+      - "#技术咨询"
+      - "#解决问题"
+    topic_ideas:
+      - "非技术创始人问我：怎么找到靠谱的程序员？"
+      - "客户说'做个App大概多少钱'，我的回答"
+      - "3个最常见的技术误区，害了很多非技术老板"
+      - "外包 vs 自己雇人 vs 找顾问：怎么选"
+      - "我帮一个创始人避开了一个200万的技术坑"
+      - "有技术想法但不会写代码，怎么落地"

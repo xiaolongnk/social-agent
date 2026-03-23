@@ -1,0 +1,24 @@
+# Credentials — never commit
+config/account.yaml
+~/.socialflow/
+
+# Session cookies
+*.json
+!config/*.json
+
+# Generated content (optional — commit if you want history)
+content/drafts/
+content/posted/
+
+# Logs
+scheduler/daily.log
+automation/last_error.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
